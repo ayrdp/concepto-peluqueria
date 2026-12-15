@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clenxa · peluquería en Gràcia (concepto)</title>
+<meta name="description" content="Concepto de web para una peluquería de barrio: un día entero de 9:30 a 20:00, con los precios delante y la hora pedida por WhatsApp sin tener que llamar.">
+<meta property="og:title" content="Clenxa · peluquería en Gràcia">
+<meta property="og:description" content="Concepto de web para una peluquería. Eliges qué te hacemos, el día y la franja, y el mensaje te llega escrito a WhatsApp.">
+<meta property="og:image" content="https://ayrdp.github.io/concepto-peluqueria/og.jpg">
+<meta property="og:url" content="https://ayrdp.github.io/concepto-peluqueria/">
+<link rel="canonical" href="https://ayrdp.github.io/concepto-peluqueria/">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#f1efea">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fonts/cabinet-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/cabinet-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/portada-800.webp" as="image" media="(max-width: 699px)">
+<link rel="preload" href="img/portada-1400.webp" as="image" media="(min-width: 700px)">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js');if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('mov','entra')</script>
+</head>
+<body>
+<a class="saltar" href="#tu-hora">Ir a pedir hora</a>
+<div class="telon" data-telon>
+  <p class="telon__h tab" aria-hidden="true"><span class="telon__a">09:29</span><span class="telon__b">09:30</span></p>
+  <p class="telon__c" aria-hidden="true">Subimos la persiana</p>
+  <button type="button" class="telon__saltar" data-saltar>Saltar</button>
+</div>
+<div class="luz" aria-hidden="true"></div>
+
+<header class="cab">
+  <a class="logo" href="#"><span class="raya" aria-hidden="true"><span class="raya__a">Cle</span><span class="raya__l"></span><span class="raya__b">nxa</span></span><span class="vh">Clenxa, inicio</span></a>
+  <p class="reloj" aria-hidden="true"><span class="reloj__h tab" data-reloj>09:30</span><span class="reloj__c" data-cap-txt>Subimos la persiana</span></p>
+  <p class="cab__concepto">Concepto<span> · negocio inventado</span></p>
+  <nav class="cab__nav" aria-label="Secciones">
+    <a href="#corte">Corte</a>
+    <a href="#color">Color</a>
+    <a href="#el-sitio">El sitio</a>
+  </nav>
+  <a class="boton boton--rojo cab__hora" href="#tu-hora">Pedir hora</a>
+</header>
+
+<a class="pastilla" href="#tu-hora" data-pastilla aria-hidden="true" tabindex="-1"><span>Tu hora</span> <span class="tab" data-p-n></span> <span class="tab" data-p-e></span> <span class="pastilla__ver">ver el mensaje</span></a>
+
+<main>
+<section class="portada" data-hora="09:30" data-cap="Subimos la persiana" aria-labelledby="t-portada">
+  <div class="nombre-caja">
+    <h1 id="t-portada" class="nombre">
+      <span class="raya raya--mueve" data-raya aria-hidden="true"><span class="rm rm--a">Clenxa</span><span class="rm rm--b">Clenxa</span><span class="raya__linea"></span></span>
+      <span class="vh">Clenxa, peluquería en Gràcia</span>
+    </h1>
+    <button type="button" class="mango" data-mango role="slider" aria-label="Mueve la raya del nombre" aria-valuemin="1" aria-valuemax="5" aria-valuenow="3" aria-valuetext="raya al medio"><svg class="mango__peine" viewBox="0 0 26 19" aria-hidden="true"><rect x="0" y="0" width="26" height="8" rx="2"/><rect x="2.0" y="7" width="1.8" height="11" rx=".9"/><rect x="6.2" y="7" width="1.8" height="11" rx=".9"/><rect x="10.4" y="7" width="1.8" height="11" rx=".9"/><rect x="14.6" y="7" width="1.8" height="11" rx=".9"/><rect x="18.8" y="7" width="1.8" height="11" rx=".9"/><rect x="23.0" y="7" width="1.8" height="11" rx=".9"/></svg><span class="mango__pista" data-pista>mueve la raya</span></button>
+  </div>
+  <div class="portada__texto">
+    <p class="portada__lead" data-palabras>Peluquería de barrio en la calle de la Perla. Cortamos, pintamos y escuchamos lo que quieres antes de coger la tijera.</p>
+    <p class="portada__llamada">El fijo suena cuando tenemos las manos llenas de tinte. Pide hora por WhatsApp y te contestamos entre clienta y clienta.</p>
+    <div class="portada__acciones">
+      <a class="boton boton--rojo" href="#tu-hora">Pedir hora por WhatsApp</a>
+      <p class="prueba"><span class="tab" data-cuenta="4.8">4,8</span> en Google · <span class="tab" data-cuenta="212">212</span> reseñas<br><span data-abierto>martes a sábado desde las 9:30</span></p>
+    </div>
+  </div>
+  <figure class="portada__foto">
+    <img src="img/portada-1400.webp" srcset="img/portada-800.webp 800w, img/portada-1400.webp 1400w" sizes="(min-width: 900px) 42vw, 100vw" width="1400" height="1750" alt="Una peluquera corta en recto un mechón de pelo mojado con la tijera, a la altura de los hombros de la clienta" fetchpriority="high">
+  </figure>
+</section>
+
+<div class="oferta" aria-label="Oferta de hoy">
+  <p class="oferta__pista" data-oferta>Hoy, martes: corte y peinado por 45 €</p>
+</div>
+
+<section id="silla" class="silla" data-hora="10:15" data-cap="Primer corte" aria-labelledby="t-silla">
+  <div class="silla__escena" data-silla>
+    <div class="silla__fijo">
+      <div class="silla__texto">
+        <h2 id="t-silla" class="silla__t">Corte con lavado y peinado:<br>cuarenta y cinco minutos en la silla</h2>
+        <p class="silla__min tab" aria-hidden="true"><span data-min>45</span><span class="silla__prima">′</span></p>
+        <ol class="silla__pasos">
+          <li><h3><span class="tab">0′</span> Hablamos</h3><p>Cómo te peinas por la mañana y cuánto tiempo le dedicas. Si traes una foto, te decimos con sinceridad si tu pelo va a hacer eso.</p></li>
+          <li><h3><span class="tab">5′</span> Lavamos</h3><p>Agua templada y dos minutos de masaje en la nuca. Va incluido en el precio, no es un extra.</p></li>
+          <li><h3><span class="tab">15′</span> Cortamos</h3><p>En mojado y por secciones, y mirándote al espejo cada poco para que veas por dónde vamos.</p></li>
+          <li><h3><span class="tab">30′</span> Secamos</h3><p>Con cepillo y secador, y te enseñamos a hacerlo tú en casa en cinco minutos.</p></li>
+          <li><h3><span class="tab">45′</span> Te miras</h3><p>Si algo no te convence, lo tocamos ahora, no cuando ya estás en la calle.</p></li>
+        </ol>
+        <div class="silla__regla" aria-hidden="true"><span style="--x:0">0′</span><span style="--x:.111">5′</span><span style="--x:.333">15′</span><span style="--x:.667">30′</span><span style="--x:1">45′</span></div>
+      </div>
+      <div class="silla__foto">
+        <img src="img/ombre-800.webp" srcset="img/ombre-800.webp 800w, img/ombre-1400.webp 1400w" sizes="(min-width: 900px) 42vw, 100vw" width="800" height="1000" loading="lazy" alt="La peluquera toca la melena de la clienta para ver cómo cae antes de empezar">
+        <img src="img/silla-lavado-800.webp" srcset="img/silla-lavado-800.webp 800w, img/silla-lavado-1400.webp 1400w" sizes="(min-width: 900px) 42vw, 100vw" width="800" height="1000" loading="lazy" alt="Lavado en el lavacabezas con la ducha y la mano en la nuca">
+        <img src="img/corte-800.webp" srcset="img/corte-800.webp 800w, img/corte-1400.webp 1400w" sizes="(min-width: 900px) 42vw, 100vw" width="800" height="1000" loading="lazy" alt="Corte en mojado: el mechón entre los dedos y la tijera">
+        <img src="img/silla-secador-800.webp" srcset="img/silla-secador-800.webp 800w, img/silla-secador-1400.webp 1400w" sizes="(min-width: 900px) 42vw, 100vw" width="800" height="1000" loading="lazy" alt="Secado con cepillo redondo y secador junto a la ventana">
+        <img src="img/tono-natural-600.webp" srcset="img/tono-natural-600.webp 600w, img/tono-natural-1000.webp 1000w" sizes="(min-width: 900px) 42vw, 100vw" width="600" height="750" loading="lazy" alt="Media melena recta y brillante, vista desde la nuca">
+        <span class="silla__corte" aria-hidden="true"></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="corte" class="corte" data-hora="11:00" data-cap="La carta" aria-labelledby="t-corte">
+  <h2 id="t-corte" class="titulo"><span class="l1" data-palabras>Cortar</span><span class="l2" data-palabras>sin prisa</span></h2>
+  <p class="corte__intro">Los precios, a la vista y sin letra pequeña. Lo que te encaje, añádelo: te lo juntamos en el mensaje de WhatsApp con el tiempo y lo que cuesta.</p>
+  <div class="indice">
+    <ul class="indice__lista">
+      <li><button type="button" data-foto="corte"><span class="indice__n">Corte con lavado y peinado</span><span class="indice__m">45 min</span><span class="indice__p tab">38 €</span></button><button type="button" class="anade" data-anade="corte" aria-pressed="false" data-n="Corte con lavado y peinado">añadir<span class="vh"> Corte con lavado y peinado</span></button></li>
+      <li><button type="button" data-foto="canas"><span class="indice__n">Corte de hombre</span><span class="indice__m">30 min · Jordi</span><span class="indice__p tab">19 €</span></button><button type="button" class="anade" data-anade="hombre" aria-pressed="false" data-n="Corte de hombre">añadir<span class="vh"> Corte de hombre</span></button></li>
+      <li><button type="button" data-foto="peine"><span class="indice__n">Rizos, cortados en seco</span><span class="indice__m">60 min · Aina</span><span class="indice__p tab">45 €</span></button><button type="button" class="anade" data-anade="rizos" aria-pressed="false" data-n="Rizos, cortados en seco">añadir<span class="vh"> Rizos, cortados en seco</span></button></li>
+      <li><button type="button" data-foto="bob"><span class="indice__n">Niños hasta 12 años</span><span class="indice__m">20 min</span><span class="indice__p tab">14 €</span></button><button type="button" class="anade" data-anade="ninos" aria-pressed="false" data-n="Niños hasta 12 años">añadir<span class="vh"> Niños hasta 12 años</span></button></li>
+      <li><button type="button" data-foto="secador"><span class="indice__n">Lavar y peinar</span><span class="indice__m">35 min</span><span class="indice__p tab">22 €</span></button><button type="button" class="anade" data-anade="peinar" aria-pressed="false" data-n="Lavar y peinar">añadir<span class="vh"> Lavar y peinar</span></button></li>
+      <li><button type="button" data-foto="bob"><span class="indice__n">Recogido para un día señalado</span><span class="indice__m">50 min · Aina</span><span class="indice__p tab">45 €</span></button><button type="button" class="anade" data-anade="recogido" aria-pressed="false" data-n="Recogido para un día señalado">añadir<span class="vh"> Recogido para un día señalado</span></button></li>
+      <li><button type="button" data-foto="peine"><span class="indice__n">Retoque de flequillo entre citas</span><span class="indice__m">10 min</span><span class="indice__p tab">5 €</span></button><button type="button" class="anade" data-anade="flequillo" aria-pressed="false" data-n="Retoque de flequillo entre citas">añadir<span class="vh"> Retoque de flequillo entre citas</span></button></li>
+    </ul>
+    <figure class="indice__foto">
+      <img data-foto-img="corte" class="es" src="img/corte-800.webp" srcset="img/corte-800.webp 800w, img/corte-1400.webp 1400w" sizes="(min-width: 900px) 34vw, 100vw" width="800" height="1000" loading="lazy" alt="Corte en seco de una melena oscura, sujetando el mechón entre los dedos">
+      <img data-foto-img="canas" src="img/canas-800.webp" srcset="img/canas-800.webp 800w, img/canas-1400.webp 1400w" sizes="34vw" width="800" height="1000" loading="lazy" alt="Corte con peine y tijera de un pelo gris mojado, junto a la pared de azulejos">
+      <img data-foto-img="peine" src="img/peine-800.webp" srcset="img/peine-800.webp 800w, img/peine-1400.webp 1400w" sizes="34vw" width="800" height="1000" loading="lazy" alt="Manos con peine y tijera recortando las puntas de un mechón liso">
+      <img data-foto-img="bob" src="img/bob-800.webp" srcset="img/bob-800.webp 800w, img/bob-1400.webp 1400w" sizes="34vw" width="800" height="1000" loading="lazy" alt="Media melena recta y brillante, vista desde la nuca">
+      <img data-foto-img="secador" src="img/secador-800.webp" srcset="img/secador-800.webp 800w, img/secador-1400.webp 1400w" sizes="34vw" width="800" height="533" loading="lazy" alt="Secado con cepillo redondo junto a la ventana">
+    </figure>
+  </div>
+</section>
+
+<section id="color" class="color" data-hora="12:00" data-cap="Tinte en reposo" aria-labelledby="t-color">
+  <h2 id="t-color" class="titulo"><span class="l1" data-palabras>Color</span><span class="l2" data-palabras>que crece bien</span></h2>
+  <div class="estudio" data-tono>
+    <div class="estudio__cab">
+      <h3 class="estudio__t">Prueba el color antes de sentarte</h3>
+      <p>Las fotos de Clenxa son en blanco y negro: el color lo eliges tú. Toca un mechón de la carta y arrastra la raya para ver el antes y el después.</p>
+    </div>
+    <figure class="estudio__foto" data-comp style="--x:.42">
+      <img class="estudio__base" src="img/tono-natural-600.webp" srcset="img/tono-natural-600.webp 600w, img/tono-natural-1000.webp 1000w" sizes="(min-width: 900px) 46vw, 100vw" width="600" height="750" loading="lazy" alt="Media melena recta vista desde la nuca, con su tono natural">
+      <div class="estudio__capa">
+        <img data-tono-img="natural" class="es" src="img/tono-natural-600.webp" srcset="img/tono-natural-600.webp 600w, img/tono-natural-1000.webp 1000w" sizes="(min-width: 900px) 46vw, 100vw" width="600" height="750" loading="lazy" alt="">
+        <img data-tono-img="chocolate" src="img/tono-chocolate-600.webp" srcset="img/tono-chocolate-600.webp 600w, img/tono-chocolate-1000.webp 1000w" sizes="(min-width: 900px) 46vw, 100vw" width="600" height="750" loading="lazy" alt="">
+        <img data-tono-img="caoba" src="img/tono-caoba-600.webp" srcset="img/tono-caoba-600.webp 600w, img/tono-caoba-1000.webp 1000w" sizes="(min-width: 900px) 46vw, 100vw" width="600" height="750" loading="lazy" alt="">
+        <img data-tono-img="cobre" src="img/tono-cobre-600.webp" srcset="img/tono-cobre-600.webp 600w, img/tono-cobre-1000.webp 1000w" sizes="(min-width: 900px) 46vw, 100vw" width="600" height="750" loading="lazy" alt="">
+        <img data-tono-img="miel" src="img/tono-miel-600.webp" srcset="img/tono-miel-600.webp 600w, img/tono-miel-1000.webp 1000w" sizes="(min-width: 900px) 46vw, 100vw" width="600" height="750" loading="lazy" alt="">
+      </div>
+      <span class="estudio__et estudio__et--a" aria-hidden="true">antes</span>
+      <span class="estudio__et estudio__et--b" aria-hidden="true" data-despues>después</span>
+      <button type="button" class="estudio__raya" data-comp-raya role="slider" aria-label="Compara antes y después" aria-valuemin="0" aria-valuemax="100" aria-valuenow="42" aria-valuetext="42 % antes"><span></span></button>
+      <figcaption class="vh" data-tono-alt>La misma media melena, en su tono natural</figcaption>
+    </figure>
+    <div class="carta">
+      <p class="carta__t"><span>Carta de color</span><span>Clenxa</span></p>
+      <div class="carta__mechones" role="radiogroup" aria-label="Elige un tono">
+          <button type="button" role="radio" aria-checked="true" data-t="natural"><img src="img/mechon-natural.webp" width="120" height="440" alt="" loading="lazy"><span class="mechon__n tab">1</span><span class="mechon__c">Natural</span></button>
+          <button type="button" role="radio" aria-checked="false" tabindex="-1" data-t="chocolate"><img src="img/mechon-chocolate.webp" width="120" height="440" alt="" loading="lazy"><span class="mechon__n tab">4</span><span class="mechon__c">Chocolate</span></button>
+          <button type="button" role="radio" aria-checked="false" tabindex="-1" data-t="caoba"><img src="img/mechon-caoba.webp" width="120" height="440" alt="" loading="lazy"><span class="mechon__n tab">4.5</span><span class="mechon__c">Caoba</span></button>
+          <button type="button" role="radio" aria-checked="false" tabindex="-1" data-t="cobre"><img src="img/mechon-cobre.webp" width="120" height="440" alt="" loading="lazy"><span class="mechon__n tab">6.4</span><span class="mechon__c">Cobre</span></button>
+          <button type="button" role="radio" aria-checked="false" tabindex="-1" data-t="miel"><img src="img/mechon-miel.webp" width="120" height="440" alt="" loading="lazy"><span class="mechon__n tab">8.3</span><span class="mechon__c">Miel</span></button>
+      </div>
+      <div class="carta__ficha" aria-live="polite">
+        <p class="carta__nombre"><span class="tab" data-f-num>1</span> <span data-f-nom>Natural</span></p>
+        <p class="carta__que" data-f-que>Tu color, sin tocar. Elige un mechón para verte con otro.</p>
+        <p class="carta__datos" data-f-datos></p>
+        <p class="carta__pie"><button type="button" class="anade" data-tono-anade aria-pressed="false" hidden>añadir a tu hora</button></p>
+      </div>
+      <p class="nota">Simulación sobre una foto de muestra. El tono de verdad lo probamos antes en un mechón de tu pelo.</p>
+    </div>
+  </div>
+  <div class="color__bloque">
+    <div class="color__texto">
+      <p class="color__lead" data-palabras>Pintamos pensando en cómo estará tu raíz dentro de seis semanas, no solo en cómo sales hoy.</p>
+      <ul class="precios">
+        <li><span>Tinte de raíz</span><span class="tab">39 €</span><button type="button" class="anade" data-anade="raiz" aria-pressed="false" data-n="Tinte de raíz">añadir<span class="vh"> Tinte de raíz</span></button></li>
+        <li><span>Tinte completo</span><span class="tab">52 €</span><button type="button" class="anade" data-anade="tinte" aria-pressed="false" data-n="Tinte completo">añadir<span class="vh"> Tinte completo</span></button></li>
+        <li><span>Mechas o balayage</span><span class="tab">desde 85 €</span><button type="button" class="anade" data-anade="mechas" aria-pressed="false" data-n="Mechas o balayage">añadir<span class="vh"> Mechas o balayage</span></button></li>
+        <li><span>Baño de color</span><span class="tab">22 €</span><button type="button" class="anade" data-anade="bano" aria-pressed="false" data-n="Baño de color">añadir<span class="vh"> Baño de color</span></button></li>
+        <li><span>Dejar crecer las canas, acompañada</span><span class="tab">desde 60 €</span><button type="button" class="anade" data-anade="canas" aria-pressed="false" data-n="Dejar crecer las canas, acompañada">añadir<span class="vh"> Dejar crecer las canas, acompañada</span></button></li>
+        <li><span>Tratamiento hidratante</span><span class="tab">15 €</span><button type="button" class="anade" data-anade="hidra" aria-pressed="false" data-n="Tratamiento hidratante">añadir<span class="vh"> Tratamiento hidratante</span></button></li>
+      </ul>
+      <p class="nota">Los precios con "desde" dependen del largo. Te lo decimos antes de empezar, no al cobrar.</p>
+    </div>
+    <figure class="foto-aire color__mechas">
+      <img src="img/mechas-800.webp" srcset="img/mechas-800.webp 800w, img/mechas-1400.webp 1400w" sizes="(min-width: 900px) 42vw, 100vw" width="1400" height="933" loading="lazy" alt="Mechas en papel de aluminio en la coronilla mientras la peluquera separa el siguiente mechón">
+      <figcaption>Mechas a mano alzada: unas dos horas y media en la silla, desde 85 €.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="el-sitio" class="sitio" data-hora="14:00" data-cap="Media persiana" aria-labelledby="t-sitio">
+  <div class="abre" data-abre>
+    <div class="abre__marco">
+      <picture>
+        <source media="(min-width: 700px)" srcset="img/sitio-ancha-1400.webp" width="1400" height="788">
+        <img class="abre__foto" src="img/lavacabezas-800.webp" width="800" height="1000" loading="lazy" alt="Fila de lavacabezas negros con las pilas blancas, con la luz de la tarde">
+      </picture>
+      <span class="abre__l abre__l--a" aria-hidden="true"></span><span class="abre__l abre__l--b" aria-hidden="true"></span>
+      <h2 id="t-sitio" class="titulo abre__t"><span class="l1">Llegas a tu hora</span><span class="l2">y no esperas</span></h2>
+    </div>
+  </div>
+  <div class="sitio__texto">
+    <p data-bloque>Tres sillas y tres personas: si tienes hora a las cinco, a las cinco estás en el lavacabezas. Carrer de la Perla 19, a 4 minutos andando del metro de Fontana (L3).</p>
+    <dl class="equipo">
+      <div><dt>Mireia</dt><dd>corte y color, abrió Clenxa en 2014</dd></div>
+      <div><dt>Jordi</dt><dd>hombre, barba y niños</dd></div>
+      <div><dt>Aina</dt><dd>rizos, recogidos y novias</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="resenas" data-hora="17:30" data-cap="Las de la tarde" aria-labelledby="t-resenas">
+  <h2 id="t-resenas" class="resenas__t">Lo que dicen en Google</h2>
+  <p class="resenas__nota">Reseñas de muestra: Clenxa es un concepto.</p>
+  <div class="resenas__marco" aria-live="polite">
+    <blockquote class="resena es">
+      <p>Fui con una foto de Pinterest y Mireia me dijo que con mi remolino no iba a quedar así. Me propuso otra cosa y llevo dos meses sin tener que plancharme el pelo.</p>
+      <footer>Laura P. · hace 3 semanas</footer>
+    </blockquote>
+    <blockquote class="resena">
+      <p>Llevo a mi hijo de seis años desde que era un bebé. Jordi le deja elegir la música y sale sin llorar, que ya es mucho.</p>
+      <footer>Marc S. · hace 2 meses</footer>
+    </blockquote>
+    <blockquote class="resena">
+      <p>Por fin alguien que corta los rizos en seco y rizo a rizo. Aina tardó una hora y valió cada minuto. Pedí hora por WhatsApp un martes y me dieron el jueves.</p>
+      <footer>Noelia R. · hace 1 mes</footer>
+    </blockquote>
+    <blockquote class="resena">
+      <p>Quería dejar de teñirme las canas y me daba pánico la fase intermedia. Me lo explicaron paso a paso y el precio fue el que me dijeron. Repetiré.</p>
+      <footer>Montse G. · hace 5 meses</footer>
+    </blockquote>
+  </div>
+  <div class="resenas__control">
+    <button type="button" class="flecha" data-res="-1" aria-label="Reseña anterior">anterior</button>
+    <span class="tab" data-res-n>1 / 4</span>
+    <button type="button" class="flecha" data-res="1" aria-label="Reseña siguiente">siguiente</button>
+  </div>
+</section>
+
+<section id="tu-hora" class="hora" data-hora="19:30" data-cap="Última del día" aria-labelledby="t-hora">
+  <div class="hora__cab">
+    <h2 id="t-hora" class="titulo"><span class="l1" data-palabras>Tu hora,</span><span class="l2" data-palabras>sin llamar</span></h2>
+    <p>Marca qué te hacemos, el día y si te va mejor por la mañana o por la tarde. Te llega el mensaje escrito a WhatsApp y te contestamos con el hueco.</p>
+  </div>
+  <form class="libreta" data-libreta>
+    <fieldset>
+      <legend><span class="tab">1</span> Qué te hacemos <span class="libreta__ayuda">(puedes marcar varias)</span></legend>
+      <div class="chips" data-que>
+        <label><input type="checkbox" name="que" value="corte" checked><span>Corte</span></label>
+        <label><input type="checkbox" name="que" value="raiz"><span>Raíz</span></label>
+        <label><input type="checkbox" name="que" value="tinte"><span>Tinte</span></label>
+        <label><input type="checkbox" name="que" value="mechas"><span>Mechas</span></label>
+        <label><input type="checkbox" name="que" value="rizos"><span>Rizos</span></label>
+        <label><input type="checkbox" name="que" value="hombre"><span>Hombre</span></label>
+        <label><input type="checkbox" name="que" value="peinar"><span>Peinar</span></label>
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend><span class="tab">2</span> Qué día</legend>
+      <div class="chips chips--dias" data-dias></div>
+    </fieldset>
+    <fieldset>
+      <legend><span class="tab">3</span> Mejor por</legend>
+      <div class="chips">
+        <label><input type="radio" name="franja" value="por la mañana" checked><span>la mañana</span></label>
+        <label><input type="radio" name="franja" value="por la tarde"><span>la tarde</span></label>
+        <label><input type="radio" name="franja" value="cuando tengáis hueco"><span>me da igual</span></label>
+      </div>
+    </fieldset>
+    <label class="campo"><span><span class="tab">4</span> Tu nombre</span><input type="text" name="nombre" autocomplete="given-name" placeholder="para saber a quién contestamos"></label>
+    <div class="ticket" aria-live="polite">
+      <p class="ticket__t">Así nos llega</p>
+      <p class="ticket__m" data-msg></p>
+      <p class="ticket__d" data-dur></p>
+    </div>
+    <a class="boton boton--rojo boton--grande" data-wa href="#" target="_blank" rel="noopener">Abrir WhatsApp con el mensaje</a>
+    <p class="nota">Al ser un concepto, WhatsApp se abre con el mensaje escrito y sin destinatario.</p>
+  </form>
+</section>
+
+<section class="cierre" data-hora="20:00" data-cap="Bajamos la persiana" aria-labelledby="t-cierre">
+  <div class="cierre__datos">
+    <h2 id="t-cierre" class="vh">Dónde y cuándo</h2>
+    <div>
+      <p class="cierre__dir">Carrer de la Perla 19<br>Gràcia, Barcelona</p>
+      <p>Metro L3 Fontana, a 4 minutos andando.</p>
+      <a class="enlace" href="https://www.google.com/maps/search/?api=1&query=Carrer+de+la+Perla+19+Barcelona" target="_blank" rel="noopener">Ver en el mapa</a>
+    </div>
+    <table class="horario" data-horario>
+      <caption class="horario__ahora" data-abierto>Martes a sábado</caption>
+      <tbody>
+        <tr data-d="2,3,4,5"><th scope="row">Martes a viernes</th><td class="tab">9:30 – 20:00</td></tr>
+        <tr data-d="6"><th scope="row">Sábado</th><td class="tab">9:00 – 14:00</td></tr>
+        <tr data-d="0,1"><th scope="row">Domingo y lunes</th><td>cerrado</td></tr>
+      </tbody>
+    </table>
+    <div>
+      <p class="tab cierre__tel">93 217 48 06</p>
+      <p>Si no lo cogemos, estamos cortando. Por WhatsApp no se pierde nada.</p>
+    </div>
+  </div>
+  <div class="persiana">
+    <img src="img/lavado-800.webp" srcset="img/lavado-800.webp 800w, img/lavado-1400.webp 1400w" sizes="100vw" width="1400" height="933" loading="lazy" alt="Lavado de cabeza al final del día, con la clienta recostada en el lavacabezas">
+    <div class="persiana__lamas" aria-hidden="true"></div>
+    <p class="persiana__frase">Mañana subimos<br>a las <span class="tab">9:30</span></p>
+  </div>
+</section>
+</main>
+
+<footer class="pie">
+  <p><strong>Concepto.</strong> Clenxa no existe: es un negocio inventado para enseñar cómo puede ser la web de una peluquería de barrio. Dirección, teléfono, precios y reseñas son de muestra, y el botón de WhatsApp abre el mensaje escrito sin destinatario.</p>
+  <p>Fotos de muestra (Unsplash). Letra: Cabinet Grotesk.</p>
+</footer>
+
+
+
+<script src="js/lenis.min.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>
